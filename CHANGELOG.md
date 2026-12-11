@@ -4,6 +4,7 @@
 
 - New "Building a list" defaults in the shared reference: combine industries, keywords, size and location (plus titles and seniority for people), use NAICS or NAF codes only when asked or next to those filters, start from saved personas, show the filters with the preview, and fix off-target samples without asking the user to.
 - `pipecorn-account-list` and `pipecorn-prospecting` apply them. A user reported that, with the MCP alone, the agent built company lists on NAICS codes only and had to be taught the method each time.
+- French SMB searches are the exception: a NAF code stays the activity filter there, as `pipecorn-france-smb` describes.
 
 ## 1.1.0 — 2026-12-11
 
