@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn Budget"
+  short_description: "Plan and price a campaign against your credits"
+  default_prompt: "Use $pipecorn-budget to tell me what I can do with 5,000 credits this month."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

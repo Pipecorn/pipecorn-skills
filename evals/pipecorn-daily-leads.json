@@ -1,0 +1,12 @@
+{
+  "skill": "pipecorn-daily-leads",
+  "cases": [
+    {"input": "Who should I contact today?", "expect": "trigger"},
+    {"input": "Give me my Daily 20", "expect": "trigger"},
+    {"input": "Morning list: best leads from my signals since yesterday", "expect": "trigger"},
+    {"input": "What are today's hottest prospects?", "expect": "trigger"},
+    {"input": "Prioritize the new leads from my alerts", "expect": "trigger"},
+    {"input": "List my alerts and delete the dead ones", "expect": "no_trigger", "note": "pipecorn-alerts"},
+    {"input": "Find 50 VP Sales in Spain", "expect": "no_trigger", "note": "pipecorn-prospecting"}
+  ]
+}

@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn France SMB"
+  short_description: "Prospect French companies by NAF code, SIREN and region"
+  default_prompt: "Use $pipecorn-france-smb to find accounting firms (NAF 69.20Z) in Auvergne-Rhône-Alpes with 10 to 50 employees and their managing partner."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

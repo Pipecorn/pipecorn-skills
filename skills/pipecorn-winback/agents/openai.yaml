@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn Win-Back"
+  short_description: "Re-engage closed-lost deals and churned customers"
+  default_prompt: "Use $pipecorn-winback to tell me which of these 30 closed-lost deals are worth reopening."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

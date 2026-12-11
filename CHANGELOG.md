@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0 — 2026-12-11
+
+- 7 new skills, 34 in total: `pipecorn-onboarding` (account health check and a first play), `pipecorn-budget` (price a campaign against credits and quotas), `pipecorn-daily-leads` (today's 20 people to contact from alert signals), `pipecorn-call-list` (mobiles for the best leads, call scripts, dialer push), `pipecorn-winback` (closed-lost and churned accounts, ranked by what changed), `pipecorn-france-smb` (NAF codes, SIRENs and French regions) and `pipecorn-territories` (balanced territories from free counts).
+- The contract test checks that the skill counts in the README and manifests match the skills shipped.
+
 ## 1.0.0 — 2026-12-11
 
 First release.
