@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn Daily Leads"
+  short_description: "Today's 20 people to contact, from your signals"
+  default_prompt: "Use $pipecorn-daily-leads to give me today's 20 leads to contact."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

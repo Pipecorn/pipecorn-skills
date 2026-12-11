@@ -1,0 +1,12 @@
+{
+  "skill": "pipecorn-france-smb",
+  "cases": [
+    {"input": "Trouve-moi des PME du BTP en Bretagne", "expect": "trigger"},
+    {"input": "Find French companies with NAF code 62.01Z in Lyon", "expect": "trigger"},
+    {"input": "Enrich these SIRENs and find the gérant", "expect": "trigger"},
+    {"input": "Target TPE plumbers in Île-de-France", "expect": "trigger"},
+    {"input": "Liste des cabinets comptables en Occitanie avec le dirigeant", "expect": "trigger"},
+    {"input": "Find SaaS companies in Germany", "expect": "no_trigger", "note": "pipecorn-account-list"},
+    {"input": "Translate this email into French", "expect": "no_trigger", "note": "none"}
+  ]
+}

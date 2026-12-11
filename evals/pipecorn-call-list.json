@@ -1,0 +1,13 @@
+{
+  "skill": "pipecorn-call-list",
+  "cases": [
+    {"input": "Build me a cold calling list for tomorrow", "expect": "trigger"},
+    {"input": "Get mobile numbers for my best 50 leads and push them to Aircall", "expect": "trigger"},
+    {"input": "Fill my Ringover dialer with these prospects", "expect": "trigger"},
+    {"input": "I want to call VP Sales in France this week, prepare the list and a script", "expect": "trigger"},
+    {"input": "Which leads should I phone first?", "expect": "trigger"},
+    {"input": "Get mobiles for everyone in this CSV", "expect": "no_trigger", "note": "pipecorn-csv"},
+    {"input": "This phone number is wrong", "expect": "no_trigger", "note": "pipecorn-data-hygiene"},
+    {"input": "Push these leads to HubSpot", "expect": "no_trigger", "note": "pipecorn-crm"}
+  ]
+}

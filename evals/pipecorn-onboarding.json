@@ -1,0 +1,12 @@
+{
+  "skill": "pipecorn-onboarding",
+  "cases": [
+    {"input": "I'm new to Pipecorn, where do I start?", "expect": "trigger"},
+    {"input": "Is my Pipecorn account set up correctly?", "expect": "trigger"},
+    {"input": "What can Pipecorn do for me?", "expect": "trigger"},
+    {"input": "Check my integrations and Sales Navigator sync", "expect": "trigger"},
+    {"input": "Help me get started", "expect": "trigger"},
+    {"input": "Find 20 CMOs in France", "expect": "no_trigger", "note": "pipecorn-prospecting"},
+    {"input": "How do I install the Pipecorn CLI?", "expect": "no_trigger", "note": "none"}
+  ]
+}
