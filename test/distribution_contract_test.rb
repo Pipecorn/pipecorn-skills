@@ -4,7 +4,7 @@ require "yaml"
 
 class DistributionContractTest < Minitest::Test
   ROOT = File.expand_path("..", __dir__)
-  PACKAGE_VERSION = "1.1.0".freeze
+  PACKAGE_VERSION = "1.1.1".freeze
   MCP_ENDPOINT = "https://mcp.pipecorn.com/mcp".freeze
 
   EXPECTED_SKILLS = %w[

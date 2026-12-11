@@ -22,15 +22,15 @@ See [references/pipecorn-reference.md](references/pipecorn-reference.md) for too
 
 Map the request to `job_titles` (or a saved `persona_id` from `pipecorn:list_personas`), `seniority_levels`, `functions`, `included_locations`, `company_headquarters`, `included_industries`, `company_size`, `company_type`, `keyword`. Add `excluded_job_titles` for obvious noise ("assistant", "intern") when the title is broad.
 
-Resolve IDs: `pipecorn:search_locations` (one place per call), `pipecorn:search_industries`. "SaaS" or "AI" are not industries: use `keyword` or the closest LinkedIn industry.
+Resolve IDs: `pipecorn:search_locations` (one place per call), `pipecorn:search_industries`. "SaaS" or "AI" are not industries: use `keyword` or the closest LinkedIn industry. Industry codes are not a substitute for titles, industries and keywords (see Building a list in the reference). If the user has a saved persona or described their method earlier, start from it.
 
 ### 2. Preview
 
-Call `pipecorn:preview_advanced_search_leads` with the filters. Show: total count, 5–10 sample leads (name, title, company, location), and how much daily extraction quota the run would use.
+Call `pipecorn:preview_advanced_search_leads` with the filters. Show: the filters used in one line, total count, 5–10 sample leads (name, title, company, location), and how much daily extraction quota the run would use.
 
 - Count far above the request → propose tighter filters or a `limit`.
 - Count below the request → say so, and suggest 2–3 broader variations (title synonyms, wider location, adjacent industry).
-- Samples off-target → fix the filters and preview again before going further.
+- Samples off-target → fix the filters yourself, preview again and say what you changed, before going further.
 
 ### 3. Extract
 
