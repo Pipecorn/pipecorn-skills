@@ -18,7 +18,7 @@ See [references/pipecorn-reference.md](references/pipecorn-reference.md) for too
 ### 1. Filters
 
 Map the request to `search_accounts` filters:
-- Who: `included_industries` / `excluded_industries`, `industry_codes` (`system: naf_rev2` or `naics`), `company_types`, `business_models`, `keyword`.
+- Who: `included_industries` / `excluded_industries` plus a `keyword` for what the company sells, then `company_types`, `business_models`. `industry_codes` (`system: naf_rev2` or `naics`) only when the user gives codes or asks for them, or next to industries and keywords (see Building a list in the reference).
 - Where: `included_locations` / `excluded_locations` (via `pipecorn:search_locations`).
 - Size: `company_size` buckets, or `min_headcount` / `max_headcount` for an exact range; `min_revenue` / `max_revenue`.
 - Momentum: `min_headcount_growth` (+ `headcount_growth_period`), `last_funding_within_days`, `min_last_funding_amount`, `min_monthly_visitors`, `min_monthly_visitor_growth`.
@@ -28,7 +28,7 @@ Map the request to `search_accounts` filters:
 
 ### 2. Preview
 
-`pipecorn:preview_search_accounts` → count and samples. Refine until the samples look right. Show how much import quota the run would use (`pipecorn:get_credits` shows what's left).
+`pipecorn:preview_search_accounts` → count and samples, with the filters used in one line. Check the samples against the request; if several don't fit, change the filters, preview again and say what changed. Show how much import quota the run would use (`pipecorn:get_credits` shows what's left).
 
 ### 3. Import
 
@@ -46,4 +46,5 @@ Decision makers at these accounts → pipecorn-prospecting with `included_accoun
 
 - An exclusion list of current customers avoids the most embarrassing outreach mistake. Ask if one exists.
 - `company_size` buckets and `min_headcount` overlap; use one or the other.
+- NAICS or NAF codes alone return companies registered under a code, which often isn't what they sell. Lead with industries and keywords.
 - Funding and traffic filters are plan-gated; a 403 means the plan doesn't include them.

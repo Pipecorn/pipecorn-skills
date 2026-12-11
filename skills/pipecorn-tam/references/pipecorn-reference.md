@@ -123,6 +123,16 @@ Never guess an ID.
 - Personas → `pipecorn:list_personas` (`persona_id` replaces `job_titles`; never pass both).
 - Lists → `pipecorn:get_lists`; lead lists from a search → `pipecorn:get_searches`.
 
+## Building a list
+
+Users should not have to teach you how to build a list. Apply these defaults to every company or lead search.
+
+- Combine filters that describe the buyer: for companies, LinkedIn industries (`pipecorn:search_industries`) plus a `keyword` for what the company sells, with size and location; for people, add job titles (or a `persona_id`) and seniority.
+- Industry codes (`industry_codes` with `naics` or `naf_rev2`) are broad registry classifications and often miss what a company actually sells. Use them only when the user gives codes or asks for them, or next to the filters above. Never make them the only filter on who the company is.
+- If the user has saved personas (`pipecorn:list_personas`) or described how they build lists earlier in the conversation, start from that.
+- Show the filters you chose in one line next to the preview, so the user can correct them before anything is spent.
+- Read the preview's samples against the request. If several don't fit, change the filters, preview again and say what you changed. Don't ask the user to fix filters you can fix yourself.
+
 ## Async patterns
 
 | Started by | Returns | Read with |
