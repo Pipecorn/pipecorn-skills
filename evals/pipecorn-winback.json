@@ -1,0 +1,12 @@
+{
+  "skill": "pipecorn-winback",
+  "cases": [
+    {"input": "Which of our closed-lost deals should we reopen?", "expect": "trigger"},
+    {"input": "Win back these churned customers", "expect": "trigger"},
+    {"input": "What changed at accounts we lost last year?", "expect": "trigger"},
+    {"input": "Re-engage old opportunities from Q1", "expect": "trigger"},
+    {"input": "Help me write win-back emails to churned clients", "expect": "trigger"},
+    {"input": "Track job changes of our customers", "expect": "no_trigger", "note": "pipecorn-champion-tracking"},
+    {"input": "Research Mirakl", "expect": "no_trigger", "note": "pipecorn-account-research"}
+  ]
+}

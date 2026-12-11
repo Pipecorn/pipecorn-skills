@@ -1,0 +1,12 @@
+{
+  "skill": "pipecorn-budget",
+  "cases": [
+    {"input": "What can I do with 5,000 credits?", "expect": "trigger"},
+    {"input": "How much will it cost to enrich 2,000 leads with emails and phones?", "expect": "trigger"},
+    {"input": "Why did my credits drop overnight?", "expect": "trigger"},
+    {"input": "Plan a campaign within 10k credits", "expect": "trigger"},
+    {"input": "How many credits and quota do I have left?", "expect": "trigger"},
+    {"input": "Size the fintech market in the UK", "expect": "no_trigger", "note": "pipecorn-tam"},
+    {"input": "Enrich this CSV", "expect": "no_trigger", "note": "pipecorn-csv"}
+  ]
+}

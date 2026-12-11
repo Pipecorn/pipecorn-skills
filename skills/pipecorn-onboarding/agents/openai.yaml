@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn Onboarding"
+  short_description: "Check your account setup and run a first play"
+  default_prompt: "Use $pipecorn-onboarding to check my Pipecorn setup and get me a first result."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

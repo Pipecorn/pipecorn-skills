@@ -2,7 +2,7 @@
 
 [Pipecorn](https://pipecorn.com) finds B2B companies and people, enriches verified work emails and mobile numbers through a waterfall of 100+ data providers, and surfaces buying signals: hiring, funding, headcount growth, job changes, tech stack and LinkedIn engagement.
 
-This repository is the official Pipecorn integration for AI agents: the remote Pipecorn MCP server plus **27 guided skills** that turn its 69 tools into complete go-to-market workflows. It installs as a Claude Code plugin, a Cursor or Agent Plugins package, a Gemini CLI extension, or a Codex/ChatGPT skill set.
+This repository is the official Pipecorn integration for AI agents: the remote Pipecorn MCP server plus **34 guided skills** that turn its 69 tools into complete go-to-market workflows. It installs as a Claude Code plugin, a Cursor or Agent Plugins package, a Gemini CLI extension, or a Codex/ChatGPT skill set.
 
 ## Install
 
@@ -12,7 +12,7 @@ Add `https://mcp.pipecorn.com/mcp` as a custom connector (Settings → Connector
 
 ### Claude Code
 
-Install the plugin to connect the MCP server and add the 27 skills:
+Install the plugin to connect the MCP server and add the 34 skills:
 
 ```
 /plugin marketplace add Pipecorn/pipecorn-skills
@@ -36,7 +36,7 @@ Cursor loads root Agent Plugins from `~/.cursor/plugins/local`. Clone this repos
 git clone https://github.com/Pipecorn/pipecorn-skills ~/.cursor/plugins/local/pipecorn
 ```
 
-Alternatively, copy the complete repository into `~/.cursor/plugins/local/pipecorn`. Restart Cursor or run `Developer: Reload Window`, then check that the 27 skills and the `pipecorn` MCP server appear.
+Alternatively, copy the complete repository into `~/.cursor/plugins/local/pipecorn`. Restart Cursor or run `Developer: Reload Window`, then check that the 34 skills and the `pipecorn` MCP server appear.
 
 ### Gemini CLI
 
@@ -78,6 +78,14 @@ OAuth clients (Claude, ChatGPT) sign in with a Pipecorn account. Other clients s
 
 ## Skills
 
+### Start
+
+| Skill | What it does |
+|---|---|
+| `pipecorn-onboarding` | Check your account setup (credits, Sales Navigator, integrations, personas) and run a first play |
+| `pipecorn-budget` | Price a campaign against your credits and quotas, and stretch a budget |
+| `pipecorn-daily-leads` | Today's 20 people to contact, ranked from your alert signals |
+
 ### Find
 
 | Skill | What it does |
@@ -89,6 +97,8 @@ OAuth clients (Claude, ChatGPT) sign in with a Pipecorn account. Other clients s
 | `pipecorn-org` | Map a company's departments and buying committee, and pick who to contact first |
 | `pipecorn-sales-navigator` | Extract a Sales Navigator search, run live relationship filters, manage account lists |
 | `pipecorn-talent` | Search for people matching a role (search only: no scoring or ranking) |
+| `pipecorn-france-smb` | Prospect French companies by NAF code, SIREN, region and size, and find the dirigeant |
+| `pipecorn-territories` | Design balanced sales territories with free counts, and build each rep's account list |
 
 ### Signals
 
@@ -128,6 +138,8 @@ OAuth clients (Claude, ChatGPT) sign in with a Pipecorn account. Other clients s
 | `pipecorn-outreach` | Personalized cold emails, LinkedIn notes and DMs, call openers |
 | `pipecorn-sequence` | Design a multi-touch cadence and add the leads to a connected Lemlist, HeyReach, Instantly or Smartlead campaign |
 | `pipecorn-crm` | Push leads to the CRM, outreach tool or dialer connected to Pipecorn |
+| `pipecorn-call-list` | Find mobiles for your best leads, write call scripts and load your dialer |
+| `pipecorn-winback` | Reopen closed-lost deals and churned customers based on what changed since |
 | `pipecorn-abm` | End-to-end account-based play on named accounts |
 
 Invoke a skill by name (for example `/pipecorn:pipecorn-prospecting` in Claude Code) or just describe what you want.
@@ -142,6 +154,10 @@ Invoke a skill by name (for example `/pipecorn:pipecorn-prospecting` in Claude C
 - "I have a call with the CMO of Alan tomorrow, brief me."
 - "Who in my network can introduce me to the decision makers at Mirakl?"
 - "Qualify my last lead search and push the qualified leads to HubSpot."
+- "Who should I contact today?"
+- "Find accounting firms (NAF 69.20Z) in Occitanie with 10 to 50 employees and their managing partner."
+- "Which of these closed-lost deals are worth reopening?"
+- "What can I do with 5,000 credits this month?"
 
 ## Credits and quotas
 
@@ -164,7 +180,7 @@ Pipecorn pushes leads only to the CRMs, outreach tools and dialers already conne
 
 ## What's in this repo
 
-- `skills/` — the 27 skills, each self-contained
+- `skills/` — the 34 skills, each self-contained
 - `shared/pipecorn-reference.md` — tool names, costs, async patterns and business rules; copied into every skill by `scripts/sync-references`
 - `evals/` — trigger and non-trigger prompts for each skill
 - `plugin.json`, `mcp.json` — portable Agent Plugins 1.0 manifests

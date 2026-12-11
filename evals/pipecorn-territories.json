@@ -1,0 +1,12 @@
+{
+  "skill": "pipecorn-territories",
+  "cases": [
+    {"input": "Split France into territories for my 4 AEs", "expect": "trigger"},
+    {"input": "Rebalance our sales territories", "expect": "trigger"},
+    {"input": "How should we divide DACH between two reps?", "expect": "trigger"},
+    {"input": "Plan territories for our new UK team", "expect": "trigger"},
+    {"input": "Assign accounts to reps by region and size", "expect": "trigger"},
+    {"input": "How big is our market in Spain?", "expect": "no_trigger", "note": "pipecorn-tam"},
+    {"input": "Build an ABM plan for these accounts", "expect": "no_trigger", "note": "pipecorn-abm"}
+  ]
+}

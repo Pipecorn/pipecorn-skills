@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn Territories"
+  short_description: "Design balanced sales territories with free counts"
+  default_prompt: "Use $pipecorn-territories to split France into 4 balanced territories for my reps."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

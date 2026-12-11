@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn Call List"
+  short_description: "Build a cold-call list with mobiles and load your dialer"
+  default_prompt: "Use $pipecorn-call-list to find mobiles for the top 50 leads of my last search and load them into Aircall."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

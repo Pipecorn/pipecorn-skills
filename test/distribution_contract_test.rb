@@ -4,7 +4,7 @@ require "yaml"
 
 class DistributionContractTest < Minitest::Test
   ROOT = File.expand_path("..", __dir__)
-  PACKAGE_VERSION = "1.0.1".freeze
+  PACKAGE_VERSION = "1.1.1".freeze
   MCP_ENDPOINT = "https://mcp.pipecorn.com/mcp".freeze
 
   EXPECTED_SKILLS = %w[
@@ -12,11 +12,15 @@ class DistributionContractTest < Minitest::Test
     pipecorn-account-list
     pipecorn-account-research
     pipecorn-alerts
+    pipecorn-budget
+    pipecorn-call-list
     pipecorn-champion-tracking
     pipecorn-competitor-conquest
     pipecorn-crm
     pipecorn-csv
+    pipecorn-daily-leads
     pipecorn-data-hygiene
+    pipecorn-france-smb
     pipecorn-growth-signals
     pipecorn-hiring-signals
     pipecorn-icp
@@ -24,6 +28,7 @@ class DistributionContractTest < Minitest::Test
     pipecorn-lookalike
     pipecorn-meeting
     pipecorn-new-hires
+    pipecorn-onboarding
     pipecorn-org
     pipecorn-outreach
     pipecorn-prospecting
@@ -34,7 +39,9 @@ class DistributionContractTest < Minitest::Test
     pipecorn-talent
     pipecorn-tam
     pipecorn-tech-stack
+    pipecorn-territories
     pipecorn-warm-intros
+    pipecorn-winback
   ].freeze
 
   MCP_TOOLS = %w[
@@ -202,6 +209,14 @@ class DistributionContractTest < Minitest::Test
     leaks = JSON_MANIFESTS.select { |path| read(path) =~ /api[-_]?key"\s*:|x-api-key"\s*:|pc_(live|test)_/i }
 
     assert_empty leaks
+  end
+
+  def test_advertised_skill_counts_match_the_skills_shipped
+    claims = (JSON_MANIFESTS + ["README.md"]).flat_map do |path|
+      read(path).scan(/\b(\d+) (?:guided )?(?:agent )?(?:skills|workflows)\b/).flatten.map { |n| [path, n.to_i] }
+    end
+
+    assert_empty claims.reject { |_, n| n == EXPECTED_SKILLS.size }
   end
 
   def test_readme_lists_every_skill

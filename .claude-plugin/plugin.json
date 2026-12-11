@@ -1,7 +1,7 @@
 {
   "name": "pipecorn",
-  "description": "Pipecorn MCP plus 27 guided skills: prospecting, CSV enrichment, account research, TAM sizing, tech-stack, hiring and growth signals, social selling, competitor conquest, job-change and new-hire alerts, warm intros, lead qualification, outreach, sequences and pushes to the CRMs, outreach tools and dialers connected to Pipecorn. Contact data comes from Pipecorn's database and third-party B2B providers; a listed person can object or ask for deletion at contact@pipecorn.com.",
-  "version": "1.0.1",
+  "description": "Pipecorn MCP plus 34 guided skills: prospecting, CSV enrichment, account research, TAM sizing, tech-stack, hiring and growth signals, social selling, competitor conquest, job-change and new-hire alerts, daily leads, win-back, warm intros, lead qualification, outreach, sequences, call lists and pushes to the CRMs, outreach tools and dialers connected to Pipecorn. Contact data comes from Pipecorn's database and third-party B2B providers; a listed person can object or ask for deletion at contact@pipecorn.com.",
+  "version": "1.1.1",
   "author": {
     "name": "Pipecorn",
     "url": "https://pipecorn.com"
