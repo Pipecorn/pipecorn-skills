@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn CRM Push"
+  short_description: "Push leads to a connected CRM, outreach tool or dialer"
+  default_prompt: "Use $pipecorn-crm to push the qualified leads of my last search to HubSpot."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

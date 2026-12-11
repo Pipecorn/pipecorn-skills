@@ -1,0 +1,12 @@
+{
+  "skill": "pipecorn-sales-navigator",
+  "cases": [
+    {"input": "Extract the leads from this Sales Navigator search", "expect": "trigger"},
+    {"input": "Find 2nd-degree connections who are VP Sales", "expect": "trigger"},
+    {"input": "Push these companies to a Sales Navigator account list", "expect": "trigger"},
+    {"input": "Search the connections of my champion on Sales Navigator", "expect": "trigger"},
+    {"input": "Leads who follow our company page", "expect": "trigger"},
+    {"input": "Find VP Sales in France", "expect": "no_trigger", "note": "pipecorn-prospecting"},
+    {"input": "Who can introduce me to this person?", "expect": "no_trigger", "note": "pipecorn-warm-intros"}
+  ]
+}

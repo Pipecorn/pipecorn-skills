@@ -1,0 +1,11 @@
+{
+  "skill": "pipecorn-org",
+  "cases": [
+    {"input": "Who should I talk to at Datadog?", "expect": "trigger"},
+    {"input": "Map the org chart of Pennylane's sales team", "expect": "trigger"},
+    {"input": "Find the buying committee at Back Market", "expect": "trigger"},
+    {"input": "List the marketing team at Alan", "expect": "trigger"},
+    {"input": "Find Heads of Sales across fintechs", "expect": "no_trigger", "note": "pipecorn-prospecting"},
+    {"input": "Who can introduce me at Alan?", "expect": "no_trigger", "note": "pipecorn-warm-intros"}
+  ]
+}

@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn Talent Sourcing"
+  short_description: "Search for candidates matching a role (search only)"
+  default_prompt: "Use $pipecorn-talent to find senior backend engineers with 5+ years of experience in Lyon."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

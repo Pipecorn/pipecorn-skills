@@ -1,0 +1,12 @@
+{
+  "skill": "pipecorn-alerts",
+  "cases": [
+    {"input": "What's new in my Pipecorn alerts?", "expect": "trigger"},
+    {"input": "Give me my weekly signals digest", "expect": "trigger"},
+    {"input": "List my alerts and delete the dead ones", "expect": "trigger"},
+    {"input": "Create a weekly alert on this Sales Navigator search", "expect": "trigger"},
+    {"input": "Which alerts stopped running?", "expect": "trigger"},
+    {"input": "Alert me on new VP Sales hires", "expect": "no_trigger", "note": "pipecorn-new-hires"},
+    {"input": "Track job changes of my champions", "expect": "no_trigger", "note": "pipecorn-champion-tracking"}
+  ]
+}

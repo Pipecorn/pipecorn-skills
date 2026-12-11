@@ -1,0 +1,12 @@
+{
+  "skill": "pipecorn-hiring-signals",
+  "cases": [
+    {"input": "Which companies are hiring SDRs in France?", "expect": "trigger"},
+    {"input": "Find companies that just posted a RevOps job", "expect": "trigger"},
+    {"input": "What jobs is Doctolib hiring for?", "expect": "trigger"},
+    {"input": "Alert me when companies start hiring data engineers", "expect": "trigger"},
+    {"input": "Hiring intent for sales roles at Series A startups", "expect": "trigger"},
+    {"input": "Source candidates for our SDR role", "expect": "no_trigger", "note": "pipecorn-talent"},
+    {"input": "Find fast-growing companies", "expect": "no_trigger", "note": "pipecorn-growth-signals"}
+  ]
+}

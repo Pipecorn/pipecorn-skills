@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn Social Selling"
+  short_description: "Turn LinkedIn post engagement into leads"
+  default_prompt: "Use $pipecorn-social-selling to extract everyone who commented on this LinkedIn post."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

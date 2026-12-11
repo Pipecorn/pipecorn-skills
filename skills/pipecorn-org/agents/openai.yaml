@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn Org Mapping"
+  short_description: "Map a company's team and buying committee"
+  default_prompt: "Use $pipecorn-org to map the sales and RevOps team at Pennylane and tell me who to contact first."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

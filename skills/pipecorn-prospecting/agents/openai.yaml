@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn Prospecting"
+  short_description: "Build and enrich a B2B lead list from an ICP"
+  default_prompt: "Use $pipecorn-prospecting to find 50 Heads of Sales at software companies of 51-200 people in France."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

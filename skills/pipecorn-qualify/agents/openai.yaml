@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn Lead Qualification"
+  short_description: "Qualify a lead search against your ICP"
+  default_prompt: "Use $pipecorn-qualify to qualify my last lead search against our ICP."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn ABM"
+  short_description: "Run an account-based play on target accounts"
+  default_prompt: "Use $pipecorn-abm to build an ABM plan for these 10 target accounts."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

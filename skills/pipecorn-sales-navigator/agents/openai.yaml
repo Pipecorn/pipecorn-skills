@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn x Sales Navigator"
+  short_description: "Extract and search with live Sales Navigator data"
+  default_prompt: "Use $pipecorn-sales-navigator to extract the leads of this Sales Navigator search URL."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

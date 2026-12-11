@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn Growth Signals"
+  short_description: "Find recently funded and fast-growing companies"
+  default_prompt: "Use $pipecorn-growth-signals to find software companies in Europe that raised in the last 90 days."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

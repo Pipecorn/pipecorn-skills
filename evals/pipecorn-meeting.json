@@ -1,0 +1,12 @@
+{
+  "skill": "pipecorn-meeting",
+  "cases": [
+    {"input": "I have a call with Marie Dupont from Doctolib tomorrow, brief me", "expect": "trigger"},
+    {"input": "Prep me for my demo with this person: linkedin.com/in/...", "expect": "trigger"},
+    {"input": "What should I know before meeting the CTO of Pennylane?", "expect": "trigger"},
+    {"input": "Give me talking points for my discovery call this afternoon", "expect": "trigger"},
+    {"input": "Research Mirakl as an account", "expect": "no_trigger", "note": "pipecorn-account-research"},
+    {"input": "Write a cold email to this CTO", "expect": "no_trigger", "note": "pipecorn-outreach"},
+    {"input": "Map the sales team at Pennylane", "expect": "no_trigger", "note": "pipecorn-org"}
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pipecorn",
+  "version": "1.0.0",
+  "description": "Find B2B companies and people, enrich verified work emails and mobiles, read buying signals and push leads to your tools through 27 guided agent workflows.",
+  "author": {
+    "name": "Pipecorn",
+    "url": "https://pipecorn.com"
+  },
+  "homepage": "https://docs.pipecorn.com/mcp/overview",
+  "repository": "https://github.com/Pipecorn/pipecorn-skills",
+  "license": "MIT",
+  "keywords": [
+    "b2b",
+    "sales-intelligence",
+    "prospecting",
+    "lead-generation",
+    "contact-enrichment",
+    "buying-signals",
+    "linkedin",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai.interface": {
+      "displayName": "Pipecorn",
+      "shortDescription": "Find B2B leads, enrich verified emails and mobiles, and act on buying signals.",
+      "developerName": "Pipecorn",
+      "category": "Sales",
+      "privacyPolicyUrl": "https://pipecorn.com/privacy-policy",
+      "termsOfServiceUrl": "https://pipecorn.com/terms-of-service",
+      "defaultPrompt": "Find 50 Heads of Sales at software companies of 51-200 people in France and enrich their emails."
+    },
+    "com.nousresearch.hermes": {
+      "servers": {
+        "pipecorn": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}

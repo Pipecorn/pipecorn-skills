@@ -1,0 +1,12 @@
+{
+  "skill": "pipecorn-tech-stack",
+  "cases": [
+    {"input": "Which companies use HubSpot in France?", "expect": "trigger"},
+    {"input": "Find Shopify stores with 50+ employees", "expect": "trigger"},
+    {"input": "Companies using Salesforce but not Gong", "expect": "trigger"},
+    {"input": "What's the tech stack of Back Market?", "expect": "trigger"},
+    {"input": "Alert me when companies start using Snowflake", "expect": "trigger"},
+    {"input": "Find companies hiring data engineers", "expect": "no_trigger", "note": "pipecorn-hiring-signals"},
+    {"input": "Companies that raised a Series A recently", "expect": "no_trigger", "note": "pipecorn-growth-signals"}
+  ]
+}

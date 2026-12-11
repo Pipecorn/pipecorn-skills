@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn Champion Tracking"
+  short_description: "Get alerted when known contacts change jobs"
+  default_prompt: "Use $pipecorn-champion-tracking to track job changes of our 500 customer champions."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn Sequence"
+  short_description: "Design a multi-touch cadence and load leads into an outreach tool"
+  default_prompt: "Use $pipecorn-sequence to design a 3-week email and LinkedIn sequence for my last lead search and add the leads to my Lemlist campaign."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

@@ -1,0 +1,11 @@
+{
+  "skill": "pipecorn-new-hires",
+  "cases": [
+    {"input": "Find newly hired VPs of Sales in France", "expect": "trigger"},
+    {"input": "Alert me when companies hire a new CMO", "expect": "trigger"},
+    {"input": "Who just got promoted to Head of Marketing?", "expect": "trigger"},
+    {"input": "New CFOs at mid-market companies this month", "expect": "trigger"},
+    {"input": "Track job changes of our customers", "expect": "no_trigger", "note": "pipecorn-champion-tracking"},
+    {"input": "Companies hiring SDRs", "expect": "no_trigger", "note": "pipecorn-hiring-signals"}
+  ]
+}

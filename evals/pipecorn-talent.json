@@ -1,0 +1,12 @@
+{
+  "skill": "pipecorn-talent",
+  "cases": [
+    {"input": "Source senior backend engineers in Berlin", "expect": "trigger"},
+    {"input": "Find candidates for a Head of Sales role with SaaS experience", "expect": "trigger"},
+    {"input": "I'm hiring a product designer in Lisbon, find profiles", "expect": "trigger"},
+    {"input": "Find people who used to be Account Executives at Salesforce", "expect": "trigger"},
+    {"input": "Find VP Engineering buyers for our dev tool", "expect": "no_trigger", "note": "pipecorn-prospecting"},
+    {"input": "Which companies are hiring data engineers?", "expect": "no_trigger", "note": "pipecorn-hiring-signals"},
+    {"input": "Rank these candidates for me", "expect": "no_trigger", "note": "none"}
+  ]
+}

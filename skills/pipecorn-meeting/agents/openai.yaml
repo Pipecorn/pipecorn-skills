@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn Meeting Prep"
+  short_description: "Brief me before a call with a prospect"
+  default_prompt: "Use $pipecorn-meeting to brief me on my demo with the Head of RevOps at Swile."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn TAM Sizing"
+  short_description: "Size a market for free with previews"
+  default_prompt: "Use $pipecorn-tam to compare the number of software companies and Heads of Sales in France, Germany and the UK."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

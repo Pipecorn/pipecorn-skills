@@ -1,0 +1,12 @@
+{
+  "skill": "pipecorn-tam",
+  "cases": [
+    {"input": "How many SaaS companies with 50-200 employees are there in France?", "expect": "trigger"},
+    {"input": "Size our market across UK, Germany and Spain", "expect": "trigger"},
+    {"input": "What's our TAM for RevOps leaders in the US?", "expect": "trigger"},
+    {"input": "Compare segments by company size before we run anything", "expect": "trigger"},
+    {"input": "How many CFOs could we target in Benelux?", "expect": "trigger"},
+    {"input": "Get me 100 Heads of Sales in France with emails", "expect": "no_trigger", "note": "pipecorn-prospecting"},
+    {"input": "Import the list of fintech companies in London", "expect": "no_trigger", "note": "pipecorn-account-list"}
+  ]
+}

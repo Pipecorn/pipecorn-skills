@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn Data Hygiene"
+  short_description: "Verify emails and fix wrong contact data"
+  default_prompt: "Use $pipecorn-data-hygiene to verify these 200 email addresses before my campaign."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

@@ -1,0 +1,12 @@
+{
+  "skill": "pipecorn-icp",
+  "cases": [
+    {"input": "Help me define our ICP", "expect": "trigger"},
+    {"input": "Create a persona for RevOps leaders", "expect": "trigger"},
+    {"input": "Who should we target? Here are our best customers", "expect": "trigger"},
+    {"input": "Update our CFO persona with new titles", "expect": "trigger"},
+    {"input": "Save this buyer profile as a persona", "expect": "trigger"},
+    {"input": "Find 50 people matching our persona", "expect": "no_trigger", "note": "pipecorn-prospecting"},
+    {"input": "How big is our market?", "expect": "no_trigger", "note": "pipecorn-tam"}
+  ]
+}

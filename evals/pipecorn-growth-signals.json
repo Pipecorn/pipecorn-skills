@@ -1,0 +1,12 @@
+{
+  "skill": "pipecorn-growth-signals",
+  "cases": [
+    {"input": "Find companies that raised a round in the last 3 months", "expect": "trigger"},
+    {"input": "Which startups grew headcount by 30% this year?", "expect": "trigger"},
+    {"input": "Companies whose sales team is growing fast", "expect": "trigger"},
+    {"input": "Scale-ups with rising website traffic in Germany", "expect": "trigger"},
+    {"input": "Alert me on newly funded fintechs", "expect": "trigger"},
+    {"input": "Which companies are hiring SDRs?", "expect": "no_trigger", "note": "pipecorn-hiring-signals"},
+    {"input": "Who just became VP Sales?", "expect": "no_trigger", "note": "pipecorn-new-hires"}
+  ]
+}

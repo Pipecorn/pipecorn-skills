@@ -1,0 +1,13 @@
+{
+  "skill": "pipecorn-crm",
+  "cases": [
+    {"input": "Push these leads to HubSpot", "expect": "trigger"},
+    {"input": "Sync the qualified leads to Salesforce", "expect": "trigger"},
+    {"input": "Add this list to my Aircall dialer", "expect": "trigger"},
+    {"input": "Send the search results to my Instantly campaign", "expect": "trigger"},
+    {"input": "Create these contacts in Pipedrive", "expect": "trigger"},
+    {"input": "Design a 5-step sequence", "expect": "no_trigger", "note": "pipecorn-sequence"},
+    {"input": "Enrich this CSV with emails", "expect": "no_trigger", "note": "pipecorn-csv"},
+    {"input": "Qualify the leads of this search", "expect": "no_trigger", "note": "pipecorn-qualify"}
+  ]
+}

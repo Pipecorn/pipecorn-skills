@@ -1,0 +1,20 @@
+{
+  "name": "pipecorn",
+  "description": "Pipecorn B2B sales intelligence for Claude Code: search, enrichment, buying signals and guided GTM workflows.",
+  "owner": {
+    "name": "Pipecorn",
+    "url": "https://pipecorn.com"
+  },
+  "plugins": [
+    {
+      "name": "pipecorn",
+      "source": ".",
+      "description": "Find and enrich B2B leads, act on buying signals, and push leads to the tools connected to your Pipecorn account, with 27 guided workflows.",
+      "author": {
+        "name": "Pipecorn"
+      },
+      "category": "sales",
+      "homepage": "https://docs.pipecorn.com/mcp/overview"
+    }
+  ]
+}

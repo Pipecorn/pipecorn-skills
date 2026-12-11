@@ -1,0 +1,25 @@
+name: Test
+
+"on":
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  contract:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+      - name: Reference copies are in sync
+        run: scripts/sync-references && git diff --exit-code -- skills
+      - name: Distribution contract
+        run: ruby test/distribution_contract_test.rb

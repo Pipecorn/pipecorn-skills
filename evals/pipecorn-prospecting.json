@@ -1,0 +1,15 @@
+{
+  "skill": "pipecorn-prospecting",
+  "cases": [
+    {"input": "Find me 50 VP Sales at SaaS companies in Germany", "expect": "trigger"},
+    {"input": "Build a prospect list of CFOs at 200-1000 employee companies in the UK", "expect": "trigger"},
+    {"input": "I need Heads of Growth at fintech startups in Paris with their emails", "expect": "trigger"},
+    {"input": "Get me leads matching our ICP: RevOps managers in the US", "expect": "trigger"},
+    {"input": "Find marketing directors in retail companies in Spain", "expect": "trigger"},
+    {"input": "Search for CTOs at companies with 11-50 employees in Benelux", "expect": "trigger"},
+    {"input": "Here's a CSV of 300 contacts, add their emails", "expect": "no_trigger", "note": "pipecorn-csv"},
+    {"input": "Find people similar to this LinkedIn profile", "expect": "no_trigger", "note": "pipecorn-lookalike"},
+    {"input": "Who should I contact at Datadog?", "expect": "no_trigger", "note": "pipecorn-org"},
+    {"input": "How many VP Sales are there in France? Don't run anything", "expect": "no_trigger", "note": "pipecorn-tam"}
+  ]
+}

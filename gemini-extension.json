@@ -1,0 +1,10 @@
+{
+  "name": "pipecorn",
+  "version": "1.0.0",
+  "description": "Find B2B companies and people, enrich verified work emails and mobiles, and act on buying signals.",
+  "mcpServers": {
+    "pipecorn": {
+      "httpUrl": "https://mcp.pipecorn.com/mcp"
+    }
+  }
+}

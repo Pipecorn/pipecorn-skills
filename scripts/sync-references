@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# Each skill folder must stay self-contained for Codex/ChatGPT, so the shared
+# reference is copied into every skill instead of linked.
+set -euo pipefail
+
+root="$(cd "$(dirname "$0")/.." && pwd)"
+source="$root/shared/pipecorn-reference.md"
+
+if [[ ! -f "$source" ]]; then
+  echo "error: $source not found" >&2
+  exit 1
+fi
+
+count=0
+for skill_dir in "$root"/skills/pipecorn-*/; do
+  mkdir -p "$skill_dir/references"
+  cp "$source" "$skill_dir/references/pipecorn-reference.md"
+  count=$((count + 1))
+done
+
+echo "Synced pipecorn-reference.md to $count skills."

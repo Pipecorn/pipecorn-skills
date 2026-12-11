@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn Inbound"
+  short_description: "Identify and qualify inbound leads"
+  default_prompt: "Use $pipecorn-inbound to tell me who signed up with jane@acme.io and whether they fit our ICP."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

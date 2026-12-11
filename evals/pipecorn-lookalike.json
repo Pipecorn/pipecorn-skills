@@ -1,0 +1,13 @@
+{
+  "skill": "pipecorn-lookalike",
+  "cases": [
+    {"input": "Find 50 people like this LinkedIn profile", "expect": "trigger"},
+    {"input": "Find companies similar to Qonto, Alan and Swile", "expect": "trigger"},
+    {"input": "Clone my best customer: here's their buyer's profile", "expect": "trigger"},
+    {"input": "Lookalike accounts for our top 3 customers", "expect": "trigger"},
+    {"input": "Get me more prospects like this one", "expect": "trigger"},
+    {"input": "Find VP Sales in France", "expect": "no_trigger", "note": "pipecorn-prospecting"},
+    {"input": "Who follows our competitor's LinkedIn page?", "expect": "no_trigger", "note": "pipecorn-competitor-conquest"},
+    {"input": "Which companies use HubSpot?", "expect": "no_trigger", "note": "pipecorn-tech-stack"}
+  ]
+}

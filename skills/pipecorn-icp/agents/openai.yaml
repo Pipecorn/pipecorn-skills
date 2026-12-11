@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn ICP & Personas"
+  short_description: "Define, validate and save your ICP and personas"
+  default_prompt: "Use $pipecorn-icp to define our ICP from our 5 best customers and save the buyer persona."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

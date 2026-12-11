@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pipecorn": {
+      "type": "http",
+      "url": "https://mcp.pipecorn.com/mcp"
+    }
+  }
+}

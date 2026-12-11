@@ -1,0 +1,12 @@
+{
+  "skill": "pipecorn-inbound",
+  "cases": [
+    {"input": "Who is behind this email: jane@acme.io?", "expect": "trigger"},
+    {"input": "We got a demo request from this address, is it a good lead?", "expect": "trigger"},
+    {"input": "Who owns this phone number?", "expect": "trigger"},
+    {"input": "Qualify today's signups", "expect": "trigger"},
+    {"input": "Score this form submission against our ICP", "expect": "trigger"},
+    {"input": "Verify this email will not bounce", "expect": "no_trigger", "note": "pipecorn-data-hygiene"},
+    {"input": "Find the email of Jane Doe at Acme", "expect": "no_trigger", "note": "pipecorn-csv"}
+  ]
+}

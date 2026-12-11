@@ -1,0 +1,12 @@
+{
+  "skill": "pipecorn-warm-intros",
+  "cases": [
+    {"input": "Who can introduce me to this person?", "expect": "trigger"},
+    {"input": "Who do I know at Alan?", "expect": "trigger"},
+    {"input": "Find a warm intro path to the CEO of Qonto", "expect": "trigger"},
+    {"input": "Mutual connections with this prospect", "expect": "trigger"},
+    {"input": "Which of my connections' former colleagues should I meet?", "expect": "trigger"},
+    {"input": "Write a cold email to the CEO of Qonto", "expect": "no_trigger", "note": "pipecorn-outreach"},
+    {"input": "Map the org chart of Alan", "expect": "no_trigger", "note": "pipecorn-org"}
+  ]
+}

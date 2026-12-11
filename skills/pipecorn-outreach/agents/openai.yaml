@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn Outreach"
+  short_description: "Write personalized cold emails and LinkedIn messages"
+  default_prompt: "Use $pipecorn-outreach to write a cold email to the VP Sales at Qonto."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

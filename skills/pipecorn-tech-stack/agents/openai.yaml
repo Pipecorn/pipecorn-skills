@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn Tech Stack"
+  short_description: "Find companies by the technologies they use"
+  default_prompt: "Use $pipecorn-tech-stack to find companies in France using Salesforce but not Outreach."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

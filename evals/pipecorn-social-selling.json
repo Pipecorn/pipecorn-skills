@@ -1,0 +1,12 @@
+{
+  "skill": "pipecorn-social-selling",
+  "cases": [
+    {"input": "Who liked and commented on this LinkedIn post?", "expect": "trigger"},
+    {"input": "Extract the engagers of this post into a lead list", "expect": "trigger"},
+    {"input": "What has this prospect been posting about?", "expect": "trigger"},
+    {"input": "Follow this influencer and capture who engages with each new post", "expect": "trigger"},
+    {"input": "Get the reactions on my last post", "expect": "trigger"},
+    {"input": "Get the followers of our competitor's page", "expect": "no_trigger", "note": "pipecorn-competitor-conquest"},
+    {"input": "Write a LinkedIn DM to this person", "expect": "no_trigger", "note": "pipecorn-outreach"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "skill": "pipecorn-account-research",
+  "cases": [
+    {"input": "Research Mirakl for me", "expect": "trigger"},
+    {"input": "Build an account plan for Back Market", "expect": "trigger"},
+    {"input": "What's going on at Contentsquare? Hiring, growth, stack", "expect": "trigger"},
+    {"input": "Is Payfit a good fit for us? Dig into the company", "expect": "trigger"},
+    {"input": "Brief me on my call with their CMO tomorrow", "expect": "no_trigger", "note": "pipecorn-meeting"},
+    {"input": "Who should I talk to at Mirakl?", "expect": "no_trigger", "note": "pipecorn-org"},
+    {"input": "Find companies similar to Mirakl", "expect": "no_trigger", "note": "pipecorn-lookalike"}
+  ]
+}

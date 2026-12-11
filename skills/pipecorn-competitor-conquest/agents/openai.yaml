@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn Competitor Conquest"
+  short_description: "Target a competitor's customers, followers and audience"
+  default_prompt: "Use $pipecorn-competitor-conquest to go after Lusha's customers and followers."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

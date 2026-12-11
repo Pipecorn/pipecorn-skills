@@ -1,0 +1,13 @@
+{
+  "skill": "pipecorn-sequence",
+  "cases": [
+    {"input": "Design a 5-touch outbound sequence for these leads", "expect": "trigger"},
+    {"input": "Create a multichannel cadence with email and LinkedIn", "expect": "trigger"},
+    {"input": "Build a 3-week sequence and add the leads to my Lemlist campaign", "expect": "trigger"},
+    {"input": "Set up a HeyReach LinkedIn campaign flow for this list", "expect": "trigger"},
+    {"input": "What sequence should I run for C-level prospects?", "expect": "trigger"},
+    {"input": "Write one cold email to this person", "expect": "no_trigger", "note": "pipecorn-outreach"},
+    {"input": "Sync these contacts to HubSpot", "expect": "no_trigger", "note": "pipecorn-crm"},
+    {"input": "Find me leads in Italy", "expect": "no_trigger", "note": "pipecorn-prospecting"}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "skill": "pipecorn-champion-tracking",
+  "cases": [
+    {"input": "Track job changes of our customers' users", "expect": "trigger"},
+    {"input": "Alert me when my champions move to a new company", "expect": "trigger"},
+    {"input": "Monitor these 2,000 contacts for job changes", "expect": "trigger"},
+    {"input": "Which of our past buyers changed jobs?", "expect": "trigger"},
+    {"input": "Find newly hired VPs of Sales", "expect": "no_trigger", "note": "pipecorn-new-hires"},
+    {"input": "Show me what's new in my alerts", "expect": "no_trigger", "note": "pipecorn-alerts"}
+  ]
+}

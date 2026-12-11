@@ -1,0 +1,12 @@
+{
+  "skill": "pipecorn-data-hygiene",
+  "cases": [
+    {"input": "Verify these emails before I send", "expect": "trigger"},
+    {"input": "Will this address bounce?", "expect": "trigger"},
+    {"input": "This phone number is wrong, find another one", "expect": "trigger"},
+    {"input": "Clean my list, I'm getting too many bounces", "expect": "trigger"},
+    {"input": "The email you found for Marc bounced", "expect": "trigger"},
+    {"input": "Find emails for these contacts", "expect": "no_trigger", "note": "pipecorn-csv"},
+    {"input": "Who is behind this email?", "expect": "no_trigger", "note": "pipecorn-inbound"}
+  ]
+}

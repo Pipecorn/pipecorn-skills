@@ -1,0 +1,11 @@
+{
+  "skill": "pipecorn-abm",
+  "cases": [
+    {"input": "Build an ABM campaign for these 20 accounts", "expect": "trigger"},
+    {"input": "Tier-1 account plan for Mirakl, Alan and Qonto", "expect": "trigger"},
+    {"input": "Go after these named accounts: committee, intros, messaging", "expect": "trigger"},
+    {"input": "Run an account-based play on our target list", "expect": "trigger"},
+    {"input": "Research Mirakl", "expect": "no_trigger", "note": "pipecorn-account-research"},
+    {"input": "Who should I contact at Alan?", "expect": "no_trigger", "note": "pipecorn-org"}
+  ]
+}

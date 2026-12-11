@@ -1,0 +1,13 @@
+{
+  "skill": "pipecorn-account-list",
+  "cases": [
+    {"input": "Build a list of fintech companies in London with 50-500 employees", "expect": "trigger"},
+    {"input": "Find companies with a Head of RevOps but no Sales Ops", "expect": "trigger"},
+    {"input": "Get me all companies with NAF code 6201Z in Lyon", "expect": "trigger"},
+    {"input": "Create an ABM account list of e-commerce companies in Germany", "expect": "trigger"},
+    {"input": "Find competitors of Pennylane", "expect": "trigger"},
+    {"input": "Find CMOs at these companies", "expect": "no_trigger", "note": "pipecorn-prospecting"},
+    {"input": "Which companies use Salesforce?", "expect": "no_trigger", "note": "pipecorn-tech-stack"},
+    {"input": "Companies similar to Alan", "expect": "no_trigger", "note": "pipecorn-lookalike"}
+  ]
+}

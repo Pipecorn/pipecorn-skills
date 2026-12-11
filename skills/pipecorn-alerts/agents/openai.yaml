@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn Alerts"
+  short_description: "Digest and manage your signal alerts"
+  default_prompt: "Use $pipecorn-alerts to show me what's new across my alerts this week."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

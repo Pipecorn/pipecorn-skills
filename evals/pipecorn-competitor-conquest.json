@@ -1,0 +1,11 @@
+{
+  "skill": "pipecorn-competitor-conquest",
+  "cases": [
+    {"input": "Find companies using our competitor Lusha", "expect": "trigger"},
+    {"input": "Get the followers of Kaspr's LinkedIn page", "expect": "trigger"},
+    {"input": "Build a displacement campaign against Apollo", "expect": "trigger"},
+    {"input": "Who engages with our competitor's posts?", "expect": "trigger"},
+    {"input": "Which companies use HubSpot?", "expect": "no_trigger", "note": "pipecorn-tech-stack"},
+    {"input": "Who commented on this post?", "expect": "no_trigger", "note": "pipecorn-social-selling"}
+  ]
+}

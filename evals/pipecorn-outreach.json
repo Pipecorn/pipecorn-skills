@@ -1,0 +1,13 @@
+{
+  "skill": "pipecorn-outreach",
+  "cases": [
+    {"input": "Write a cold email to the Head of Marketing at Alan", "expect": "trigger"},
+    {"input": "Draft a LinkedIn connection note for this prospect", "expect": "trigger"},
+    {"input": "Personalize a first message for these 10 leads", "expect": "trigger"},
+    {"input": "Write a call opener for this CTO", "expect": "trigger"},
+    {"input": "Help me write a DM based on her recent LinkedIn post", "expect": "trigger"},
+    {"input": "Build me a 5-step email and LinkedIn sequence", "expect": "no_trigger", "note": "pipecorn-sequence"},
+    {"input": "Prepare me for my call with this person tomorrow", "expect": "no_trigger", "note": "pipecorn-meeting"},
+    {"input": "Push these leads to Lemlist", "expect": "no_trigger", "note": "pipecorn-crm"}
+  ]
+}

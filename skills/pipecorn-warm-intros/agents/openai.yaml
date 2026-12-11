@@ -1,0 +1,11 @@
+interface:
+  display_name: "Pipecorn Warm Intros"
+  short_description: "Find who in your network can introduce you"
+  default_prompt: "Use $pipecorn-warm-intros to find who can introduce me to the decision makers at Mirakl."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "pipecorn"
+      description: "Pipecorn MCP server"
+      transport: "streamable_http"
+      url: "https://mcp.pipecorn.com/mcp"

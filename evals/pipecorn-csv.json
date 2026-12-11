@@ -1,0 +1,13 @@
+{
+  "skill": "pipecorn-csv",
+  "cases": [
+    {"input": "Enrich this CSV with emails", "expect": "trigger"},
+    {"input": "Here's a list of 200 LinkedIn URLs, find their mobile numbers", "expect": "trigger"},
+    {"input": "Add phone numbers to my event attendee spreadsheet", "expect": "trigger"},
+    {"input": "Fill in the missing emails in this file", "expect": "trigger"},
+    {"input": "I exported contacts from our webinar, can you get their work emails?", "expect": "trigger"},
+    {"input": "Find me 20 CMOs in France", "expect": "no_trigger", "note": "pipecorn-prospecting"},
+    {"input": "Check if these emails will bounce", "expect": "no_trigger", "note": "pipecorn-data-hygiene"},
+    {"input": "Who is behind this email address?", "expect": "no_trigger", "note": "pipecorn-inbound"}
+  ]
+}

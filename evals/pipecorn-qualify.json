@@ -1,0 +1,11 @@
+{
+  "skill": "pipecorn-qualify",
+  "cases": [
+    {"input": "Qualify the leads in my last search", "expect": "trigger"},
+    {"input": "Clean this lead list, remove people outside our ICP", "expect": "trigger"},
+    {"input": "Disqualify the students and recruiters from this list", "expect": "trigger"},
+    {"input": "Review these 500 leads and keep only decision makers", "expect": "trigger"},
+    {"input": "Verify these emails", "expect": "no_trigger", "note": "pipecorn-data-hygiene"},
+    {"input": "Push qualified leads to HubSpot", "expect": "no_trigger", "note": "pipecorn-crm"}
+  ]
+}
